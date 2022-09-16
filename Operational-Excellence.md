@@ -1,4 +1,4 @@
-Topics:
+## Topics:
 - Resiliency & High-Availability
 - [Backup](https://github.com/regismartelFX/Workshops/wiki/Operational-Excellence:-Backup)
 - Disaster Recovery
