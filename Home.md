@@ -8,7 +8,7 @@ Each workshop will feature:
 - Known issues and limitations (🚩)
 - Questions from audience
 
-**[Operational Excellence](./Operational Excellence.md)**
+[Operational Excellence](./Operational Excellence.md)
 
 Presentation duration: 150 min.
 
