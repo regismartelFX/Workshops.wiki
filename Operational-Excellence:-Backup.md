@@ -17,7 +17,7 @@
     - 🚩 Azure policies for backup are not compatible with Lift & Shifted VMs (filters).
   - 🚩 Impossible to restore individual files without restoring the full disk. Use with caution with file servers.
 - SQL:
-  - [https://docs.microsoft.com/en-us/azure/backup/backup-azure-sql-database](https://docs.microsoft.com/en-us/azure/backup/backup-azure-sql-database)
+  - 🖥️ [SQL Server Backup in Azure VMs](https://docs.microsoft.com/en-us/azure/backup/backup-azure-sql-database)
   - Replaces the SQL-Agent managed backups and saves the disk space.
   - Centralize management through [Backup center](https://docs.microsoft.com/en-us/azure/backup/backup-center-overview).
   - Also available for other database management system (DBMS):
@@ -25,7 +25,7 @@
     - PostgreSQL
 
 ## PaaS / SaaS:
-  - 🖥️ Storage account have Data Protection
+  - 🖥️ Azure Storage provides [Data protection](https://learn.microsoft.com/en-us/azure/storage/blobs/data-protection-overview)
   - 🖥️ [Backup vault](https://docs.microsoft.com/en-us/azure/backup/backup-vault-overview)
     - Azure Disks (Provides agentless snapshots backup for OS or data disk regardless of whether they are currently attached to a running VM.)
     - Azure Blobs (Azure Storage)
