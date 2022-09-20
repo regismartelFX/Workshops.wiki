@@ -1,9 +1,9 @@
 ## On-premises:
-- [https://docs.microsoft.com/en-us/azure/backup/backup-mabs-protection-matrix](https://docs.microsoft.com/en-us/azure/backup/backup-mabs-protection-matrix)
+- [Azure Backup Server](https://docs.microsoft.com/en-us/azure/backup/backup-mabs-protection-matrix)
 
 ## IaaS:
-- VM (disks):
-  - [https://docs.microsoft.com/en-us/azure/backup/backup-azure-vms-introduction](https://docs.microsoft.com/en-us/azure/backup/backup-azure-vms-introduction)
+- VM:
+  - [Azure VM backup](https://docs.microsoft.com/en-us/azure/backup/backup-azure-vms-introduction)
   - 🖥️ Recovery Services Vault
     - Restrict access over RSVs by using RBAC (e.g., Azure Backup administrator, contributor, operator roles)
     - Leverage [Azure Backup Instant Restore capability](https://docs.microsoft.com/en-us/azure/backup/backup-instant-restore-capability), which uses snapshots of the VMs
