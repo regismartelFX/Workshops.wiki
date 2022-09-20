@@ -4,5 +4,5 @@
 - Disaster Recovery
 - Infrastructure Monitoring/Logging
 - Application Monitoring/Logging
-- Patch Management
+- [Patch Management](https://github.com/regismartelFX/Workshops/wiki/Operational-Excellence-Patch-Management)
 - Inventory Management
