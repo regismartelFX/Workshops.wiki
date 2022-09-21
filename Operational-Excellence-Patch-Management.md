@@ -1,6 +1,6 @@
 ## On-premises:
 - [Cloud management gateway (CMG)](https://learn.microsoft.com/en-us/mem/configmgr/core/clients/manage/cmg/overview)
-  - You also don't need to expose your on-premises infrastructure to the internet.
+  - You don't need to expose your on-premises infrastructure to the internet.
 
 ## IaaS:
 - VM:
