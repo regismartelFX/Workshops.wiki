@@ -7,7 +7,7 @@
   - [Automatic VM guest patching](https://learn.microsoft.com/en-us/azure/virtual-machines/automatic-vm-guest-patching)
     - Patches classified as Critical or Security - only - are automatically downloaded and applied on the VM.
   - 🖥️ [Update Management in Azure Automation](https://learn.microsoft.com/en-us/azure/automation/update-management/overview)
-    - 🚩 Some Linux distributions are not able to classify updates properly.
+    - 🚩 [Update classification](https://learn.microsoft.com/en-ca/azure/automation/update-management/overview#update-classifications) shown and reported for Linux by Update Management may be incorrect.
 
 
 ## PaaS / SaaS:
