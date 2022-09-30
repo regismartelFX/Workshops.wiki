@@ -14,5 +14,5 @@
 
 - As per [Microsoft shared responsibility model](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility#division-of-responsibility):
   - You not responsible for patching the OS in the PaaS model.  However, patching the application is a shared responsibility.
-    ![Patching the application is a shared responsibility](https://github.com/regismartelFX/Workshops/blob/feature/patchmanagement/Operational%20Excellence/.wiki%20images/7b19d9f7-4489-4f5a-8f8f-a95187fc61a9.png)
+    ![Patching the application is a shared responsibility](https://github.com/regismartelFX/Workshops/blob/main/Operational%20Excellence/.wiki%20images/7b19d9f7-4489-4f5a-8f8f-a95187fc61a9.png)
   - You are responsible for patching neither the OS nor the application in the SaaS model.
