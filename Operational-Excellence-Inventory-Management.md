@@ -1,9 +1,9 @@
 ## General:
 - Change Tracking and Inventory:
-    - extends visibility for in-VM changes
-    - allows tracking changes in VM hosted in Azure, on-premises, and other cloud environments
-    - makes use of Azure Security Center File Integrity Monitoring (FIM) to examines operating system and application files, and Windows Registry.
-    - forwards data to Azure Monitor Logs, and this collected data is stored in a Log Analytics workspace.
+    - Extends visibility for in-VM changes.
+    - Allows tracking changes in VM hosted in Azure, on-premises, and other cloud environments.
+    - Makes use of Azure Security Center File Integrity Monitoring (FIM) to examines operating system and application files, and Windows Registry.
+    - Forwards data to Azure Monitor Logs, and this collected data is stored in a Log Analytics workspace.
 - 🖥️ Items that are tracked by Change Tracking and Inventory include:
     - Windows software - Native  
     - Linux software (packages) - Native  

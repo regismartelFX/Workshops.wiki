@@ -14,5 +14,6 @@
         ![Architecture elements after a failover has occurred](https://github.com/regismartelFX/Workshops/blob/main/Operational%20Excellence/.wiki%20images/4813baff-7dd8-4516-a18b-7e6e808a42d5.png)         
         - 🚩 This is a one-way trip!  There is no turning around.  This is not HA, this is DR...  (VM01 => VM02 => VM03)  
         - You can test failovers in an isolated Test failover network  
+    - ASR is an implementation of a "Active-passive with cold standby" [failover solution](https://learn.microsoft.com/en-us/azure/networking/disaster-recovery-dns-traffic-manager).  Other approaches exists but there is always a balancing act between disaster recovery readiness and cost management.   
     - 🚩 [Failover isn't automatic](https://docs.microsoft.com/en-us/azure/site-recovery/site-recovery-faq#is-failover-automatic-)
     - Use [recovery plans](https://docs.microsoft.com/en-us/azure/site-recovery/recovery-plan-overview) to gather machines into recovery groups in order to define a systematic recovery process
