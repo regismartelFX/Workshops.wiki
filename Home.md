@@ -13,7 +13,7 @@ Each workshop will feature:
 Presentation duration: 150 min.
 
 Topics:
-- Resiliency & High-Availability (20 min.)
+- Resiliency and High-Availability (20 min.)
 - Backup (20 min.)
 - Disaster Recovery (20 min.)
 - Monitoring and Logging for Infrastructure and Application (40 min.)
