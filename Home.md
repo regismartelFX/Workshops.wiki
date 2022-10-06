@@ -10,12 +10,12 @@ Each workshop will feature:
 
 ## [Operational Excellence](https://github.com/regismartelFX/Workshops/wiki/Operational-Excellence)
 
-Presentation duration: 150 min.
+Presentation duration: 140 min.
 
 Topics:
-- Resiliency and High-Availability (20 min.)
 - Backup (20 min.)
 - Disaster Recovery (20 min.)
+- Inventory Management (20 min.)
 - Monitoring and Logging for Infrastructure and Application (40 min.)
 - Patch Management (20 min.)
-- Inventory Management (20 min.)
+- Resiliency and High-Availability (20 min.)
