@@ -12,6 +12,8 @@
 
 ## PaaS / SaaS:
 
+- Depending on the Cloud model you use, the responsibilities change. As you move from IaaS, to PaaS and then to SaaS, you’ll find that you are responsible for less and the cloud service provider is responsible for more.
+    ![Separation of responsibility](https://github.com/regismartelFX/Workshops/blob/main/Operational%20Excellence/.wiki%20images/ed000143-d7d8-46dd-9c8c-c503d99ec4d7.png)
 - As per [Microsoft shared responsibility model](https://learn.microsoft.com/en-us/azure/security/fundamentals/shared-responsibility#division-of-responsibility):
   - You not responsible for patching the OS in the PaaS model.  However, patching the application is a shared responsibility.
     ![Patching the application is a shared responsibility](https://github.com/regismartelFX/Workshops/blob/main/Operational%20Excellence/.wiki%20images/7b19d9f7-4489-4f5a-8f8f-a95187fc61a9.png)
