@@ -30,6 +30,7 @@
 
 ## Application:  
 - [Application Insights overview](https://learn.microsoft.com/en-us/azure/azure-monitor/app/app-insights-overview?tabs=net)  
+- [Application Insights Overview dashboard](https://learn.microsoft.com/en-us/azure/azure-monitor/app/overview-dashboard)
 - 🖥️ [By viewing an Application Insights resource in the Azure portal, you can visualize the telemetry captured from your app in a variety of ways.](https://learn.microsoft.com/en-us/training/modules/capture-page-load-times-application-insights/2-enable-application-insights)  
     - Runtime instrumentation -> built-in  
     - Build-time instrumentation -> server-side SDK  
