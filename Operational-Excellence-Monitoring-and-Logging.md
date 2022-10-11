@@ -18,10 +18,10 @@
     - ServiceNow Service Catalog Integration  
         - [Connect ServiceNow with IT Service Management Connector](https://learn.microsoft.com/en-us/azure/azure-monitor/alerts/itsmc-connections-servicenow)  
         - From SN: [Azure and ServiceNow: Integrate your IT Operations to the Microsoft Cloud](https://www.servicenow.com/content/dam/servicenow-assets/public/en-us/doc-type/resource-center/solution-brief/azure-now-solution-brief.pdf)
-        - Azure Marketplace: [IT Service Management Connector](https://azuremarketplace.microsoft.com/en-CA/marketplace/apps/microsoft.itsmconnector?tab=overview)
-- 🖥️ **[Azure Advisor](https://learn.microsoft.com/en-us/azure/advisor/advisor-overview)** is a personalized cloud consultant that helps you follow best practices to optimize your Azure deployments. It analyzes your resource configuration and usage telemetry and then recommends solutions that can help you improve the cost effectiveness, performance, Reliability (formerly called High availability), and security of your Azure resources.   
-    - Ensure you follow Azure best practices
-- 🖥️ **[Microsoft Cost Management](https://azure.microsoft.com/en-au/products/cost-management/#overview)** allows you to track resource usage and manage costs across all your clouds with a single, unified view, and access rich operational and financial insights to make informed decisions.
+        - Azure Marketplace: [IT Service Management Connector](https://azuremarketplace.microsoft.com/en-CA/marketplace/apps/microsoft.itsmconnector?tab=overview)  
+- 🖥️ **[Azure Advisor](https://learn.microsoft.com/en-us/azure/advisor/advisor-overview)** is a personalized cloud consultant that helps you follow best practices to optimize your Azure deployments. It analyzes your resource configuration and usage telemetry and then recommends solutions that can help you improve the cost effectiveness, performance, Reliability (formerly called High availability), and security of your Azure resources.  
+    - Ensure you follow Azure best practices  
+- 🖥️ **[Microsoft Cost Management](https://azure.microsoft.com/en-au/products/cost-management/#overview)** allows you to track resource usage and manage costs across all your clouds with a single, unified view, and access rich operational and financial insights to make informed decisions.  
 
 ## Infrastructure:  
 - [Collect data from Azure resources](https://learn.microsoft.com/en-us/azure/azure-monitor/best-practices-data-collection#collect-data-from-azure-resources)  
