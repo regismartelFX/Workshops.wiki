@@ -15,7 +15,14 @@
   - 🖥️ Manage VM backups with Azure policies
     - Backup policies ≠ Azure policies for backup.
     - 🚩 Azure policies for backup are not compatible with Lift & Shifted VMs (filters).
-  - 🚩 Impossible to restore individual files without restoring the full disk. Use with caution with file servers.
+  - Use with caution with file servers:  
+    - 🚩 No tracking of single files modifications.  
+    - 🚩 Impossible to restore individual files without restoring the full disk.  
+    - Leverage [Windows File History](https://support.microsoft.com/en-us/windows/file-history-in-windows-5de0e203-ebae-05ab-db85-d5aa0a199255) and/or [Azure NetApp Files backup](https://learn.microsoft.com/en-us/azure/azure-netapp-files/backup-introduction):  
+      - Use the [single-file snapshot restore feature](https://learn.microsoft.com/en-us/azure/azure-netapp-files/snapshots-restore-file-single) to recover individual files directly within a volume from a snapshot.  
+      - 🚩 [Supported in very few regions](https://learn.microsoft.com/en-us/azure/azure-netapp-files/backup-introduction#supported-regions).  
+      - To take a look at how Azure NetApp Files Snapshots work: [Azure NetApp Files Snapshot Overview](https://videos.files.wordpress.com/LMleM47v/how-anf-snapshots-work_hd.mp4).  
+
 - SQL:
   - 🖥️ [SQL Server Backup in Azure VMs](https://docs.microsoft.com/en-us/azure/backup/backup-azure-sql-database)
   - Replaces the SQL-Agent managed backups and saves the disk space.
